@@ -2264,6 +2264,8 @@
     "abschlussbericht",
     "angehörigenvertretungsrecht",
     "beratung",
+    "besonderer-vertreter-im-verwaltungsverfahren",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuerbestellung",
     "betreuerpflichten",
     "betreuervergütung",
@@ -2650,6 +2652,8 @@
     "berufsbetreuer",
     "berufsbetreuer",
     "berufsbetreuer",
+    "besonderer-vertreter-im-verwaltungsverfahren",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "besonderer-vertreter-im-verwaltungsverfahren",
     "bestattung",
     "bestattung",
@@ -4130,7 +4134,6 @@
     "checkliste-personenbogen",
     "elektronischer-identitätsnachweis",
     "erziehungsmaßregeln",
-    "gesetzestexte",
     "kindschaftsrecht",
     "meldepflicht",
     "personenstand",
@@ -5871,6 +5874,7 @@
     "ausbildung",
     "ausländer",
     "ausländer",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuerpflichten",
     "betreuungsverein",
     "betreuungsverfahren",
@@ -7142,6 +7146,7 @@
     "geschäftsfähigkeit",
     "geschäftsfähigkeit",
     "geschäftsfähigkeit",
+    "gesetzestexte",
     "gesetzliche-vertretung",
     "haftpflichtversicherung",
     "mündelgeld",
@@ -8575,6 +8580,7 @@
   "rechtliche": [
     "arbeitsvertrag",
     "ausländer",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuer-(ehrenamt)",
     "betreuerhaftung",
     "checkliste-betreuerpflichten",
@@ -8662,6 +8668,7 @@
     "assistenzleistungen",
     "aufgabenkreis",
     "beglaubigung-durch-betreuungsbehörde",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuerpflichten",
     "dauervergütung",
     "eherecht-und-betreuung",
@@ -9393,6 +9400,7 @@
     "aufgabenkreis",
     "beamte-als-betreuer",
     "behördenangelegenheiten",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "bestattung",
     "betreuerbestellung",
     "betreuungsbehördengesetz",
@@ -11395,6 +11403,7 @@
   "ihre": [
     "beglaubigung-durch-betreuungsbehörde",
     "begleitforschung",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "digitale-barrierefreiheit",
     "eingliederungshilfe",
     "eingliederungshilfe",
@@ -11663,7 +11672,8 @@
     "patientenverfügung"
   ],
   "verwaltungsakt": [
-    "beglaubigung-durch-betreuungsbehörde"
+    "beglaubigung-durch-betreuungsbehörde",
+    "besonderer-vertreter-im-verwaltungsverfahren"
   ],
   "inkrafttreten": [
     "beglaubigung-durch-betreuungsbehörde",
@@ -12479,6 +12489,76 @@
     "heilbehandlung",
     "prozessführung"
   ],
+  "bundesländer": [
+    "besonderer-vertreter-im-verwaltungsverfahren",
+    "bestattung",
+    "gemeinwohlorientierung",
+    "kirchenaustritt",
+    "polizeirecht",
+    "psychisch-kranken-gesetz"
+  ],
+  "erlassen": [
+    "besonderer-vertreter-im-verwaltungsverfahren"
+  ],
+  "vwvfg": [
+    "besonderer-vertreter-im-verwaltungsverfahren",
+    "vertretung-gegenüber-behörden"
+  ],
+  "verwaltungsrecht": [
+    "besonderer-vertreter-im-verwaltungsverfahren"
+  ],
+  "rechtsbegriff": [
+    "besonderer-vertreter-im-verwaltungsverfahren",
+    "insichgeschäft",
+    "intellektuelle-beeinträchtigung"
+  ],
+  "verwaltungsakts": [
+    "besonderer-vertreter-im-verwaltungsverfahren",
+    "widerspruchsrecht"
+  ],
+  "bildete": [
+    "besonderer-vertreter-im-verwaltungsverfahren"
+  ],
+  "bekanntgabe": [
+    "besonderer-vertreter-im-verwaltungsverfahren",
+    "betreuervergütung",
+    "erbschaft",
+    "familienverfahrensgesetz",
+    "gesetzestexte",
+    "mahnverfahren",
+    "rechtsmittel"
+  ],
+  "sogenannte": [
+    "besonderer-vertreter-im-verwaltungsverfahren",
+    "bezirksrevisor",
+    "gemeinwohlorientierung",
+    "gesamtplanverfahren",
+    "gesetzgebung"
+  ],
+  "bürgerinnen": [
+    "besonderer-vertreter-im-verwaltungsverfahren"
+  ],
+  "bürgern": [
+    "besonderer-vertreter-im-verwaltungsverfahren"
+  ],
+  "verwaltungsakte": [
+    "besonderer-vertreter-im-verwaltungsverfahren"
+  ],
+  "rücknahme": [
+    "besonderer-vertreter-im-verwaltungsverfahren"
+  ],
+  "widerruf": [
+    "besonderer-vertreter-im-verwaltungsverfahren",
+    "erbschaft",
+    "kontrollbetreuer",
+    "online-lexikon-betreuungsrecht:datenschutz"
+  ],
+  "beispiel": [
+    "besonderer-vertreter-im-verwaltungsverfahren",
+    "geschäftsfähigkeit",
+    "rechtsverkehr-in-deutschland",
+    "strafprozess"
+  ],
   "sozialrechtlichen": [
     "besonderer-vertreter-im-verwaltungsverfahren"
   ],
@@ -12613,13 +12693,6 @@
     "bestattung",
     "erbschaft",
     "tod-des-betreuten"
-  ],
-  "bundesländer": [
-    "bestattung",
-    "gemeinwohlorientierung",
-    "kirchenaustritt",
-    "polizeirecht",
-    "psychisch-kranken-gesetz"
   ],
   "bestattungspflichtig": [
     "bestattung"
@@ -13895,14 +13968,6 @@
   ],
   "beginnt": [
     "betreuervergütung"
-  ],
-  "bekanntgabe": [
-    "betreuervergütung",
-    "erbschaft",
-    "familienverfahrensgesetz",
-    "gesetzestexte",
-    "mahnverfahren",
-    "rechtsmittel"
   ],
   "vergütungsanspruch": [
     "betreuervergütung",
@@ -15591,12 +15656,6 @@
     "betreuungszahlen",
     "wahlrecht",
     "wahlrecht"
-  ],
-  "sogenannte": [
-    "bezirksrevisor",
-    "gemeinwohlorientierung",
-    "gesamtplanverfahren",
-    "gesetzgebung"
   ],
   "bezirksrevisor": [
     "bezirksrevisor",
@@ -17630,11 +17689,6 @@
     "erbschaft",
     "tod-des-betreuten"
   ],
-  "widerruf": [
-    "erbschaft",
-    "kontrollbetreuer",
-    "online-lexikon-betreuungsrecht:datenschutz"
-  ],
   "gemeinschaftlichen": [
     "erbschaft",
     "testierfähigkeit"
@@ -18891,11 +18945,6 @@
     "geschäftsfähigkeit",
     "vorführung"
   ],
-  "beispiel": [
-    "geschäftsfähigkeit",
-    "rechtsverkehr-in-deutschland",
-    "strafprozess"
-  ],
   "einseitige": [
     "geschäftsfähigkeit"
   ],
@@ -19049,6 +19098,9 @@
     "pflegeversicherung",
     "pflegeversicherung",
     "wohn--und-betreuungsvertragsgesetz"
+  ],
+  "besonderer": [
+    "gesetzestexte"
   ],
   "schutz": [
     "gesetzestexte",
@@ -19973,10 +20025,6 @@
   ],
   "inklusionsbetriebe": [
     "inklusionsbetrieb"
-  ],
-  "rechtsbegriff": [
-    "insichgeschäft",
-    "intellektuelle-beeinträchtigung"
   ],
   "insichgeschäfts": [
     "insichgeschäft"
@@ -23857,9 +23905,6 @@
   "steuern": [
     "vertretung-gegenüber-behörden"
   ],
-  "vwvfg": [
-    "vertretung-gegenüber-behörden"
-  ],
   "brandt": [
     "vertretung-gegenüber-behörden"
   ],
@@ -24124,9 +24169,6 @@
     "werkstatt-für-behinderte-menschen"
   ],
   "rechtmäßigkeit": [
-    "widerspruchsrecht"
-  ],
-  "verwaltungsakts": [
     "widerspruchsrecht"
   ],
   "betreuungsleistungen": [
