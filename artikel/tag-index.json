@@ -7275,6 +7275,7 @@
     "erbausschlagung",
     "gegenbetreuer",
     "geldanlage",
+    "interoperabilität",
     "kindschaftsrecht",
     "neu",
     "online-lexikon-betreuungsrecht:über-online-lexikon-betreuungsrecht",
@@ -10493,6 +10494,7 @@
     "ausländer",
     "ausländer",
     "haager-übereinkommen",
+    "interoperabilität",
     "interoperabilität",
     "ordre-public"
   ],
@@ -20100,6 +20102,15 @@
     "interoperabilität"
   ],
   "verwandter": [
+    "interoperabilität"
+  ],
+  "referenzterminologie": [
+    "interoperabilität"
+  ],
+  "gesundheitswesen": [
+    "interoperabilität"
+  ],
+  "snomed": [
     "interoperabilität"
   ],
   "jeweiligen": [
