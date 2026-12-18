@@ -14682,8 +14682,7 @@
   ],
   "erweiterte": [
     "betreuungsbehörde",
-    "erweiterte-unterstützung",
-    "gemeinwohlorientierung"
+    "erweiterte-unterstützung"
   ],
   "querschnittsaufgaben": [
     "betreuungsbehörde",
@@ -18449,6 +18448,10 @@
   "kompetenz": [
     "gemeinwohlorientierung"
   ],
+  "rundfunkbeitrag": [
+    "gemeinwohlorientierung",
+    "rundfunkbeitrag"
+  ],
   "betreuungsarbeitsgemeinschaft": [
     "gemeinwohlorientierung",
     "krankenversicherung"
@@ -22157,9 +22160,6 @@
     "rundfunkbeitrag"
   ],
   "rundfunkfreiheit": [
-    "rundfunkbeitrag"
-  ],
-  "rundfunkbeitrag": [
     "rundfunkbeitrag"
   ],
   "rückwirkende": [
