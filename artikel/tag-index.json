@@ -8548,6 +8548,7 @@
   "überprüfungsfrist": [
     "anzeigepflicht",
     "betreuungsverfahren",
+    "einstweilige-anordnung",
     "verlängerung-der-betreuung",
     "vorläufiger-betreuer"
   ],
@@ -8593,7 +8594,8 @@
     "gesetzlicher-vertreter",
     "heilbehandlung",
     "krankenversicherung",
-    "mitteilungspflicht"
+    "mitteilungspflicht",
+    "überprüfungsfrist"
   ],
   "soziale": [
     "arbeitsvertrag",
@@ -8757,7 +8759,8 @@
   ],
   "inklusionsbetrieb": [
     "arbeitsvertrag",
-    "geheimhaltungspflicht"
+    "geheimhaltungspflicht",
+    "psychisch-kranken-gesetz"
   ],
   "arbeitsunfall": [
     "arbeitsvertrag",
@@ -11675,7 +11678,8 @@
   ],
   "verwaltungsakt": [
     "beglaubigung-durch-betreuungsbehörde",
-    "besonderer-vertreter-im-verwaltungsverfahren"
+    "besonderer-vertreter-im-verwaltungsverfahren",
+    "überprüfungsfrist"
   ],
   "inkrafttreten": [
     "beglaubigung-durch-betreuungsbehörde",
@@ -15248,8 +15252,7 @@
   ],
   "amtsermittlungspflicht": [
     "betreuungssache",
-    "diskriminierungsverbot",
-    "einstweilige-anordnung"
+    "diskriminierungsverbot"
   ],
   "unterbringungsverfahren": [
     "betreuungssache",
@@ -17097,7 +17100,6 @@
     "erörterungsgespräch",
     "intellektuelle-beeinträchtigung",
     "natürlicher-wille",
-    "psychisch-kranken-gesetz",
     "schweigepflicht",
     "selbstbestimmung",
     "selbstbestimmung",
@@ -17708,7 +17710,8 @@
     "erbschaft",
     "gerichtskosten",
     "heilbehandlung",
-    "unterstützte-kommunikation"
+    "unterstützte-kommunikation",
+    "überprüfungsfrist"
   ],
   "geltend": [
     "erbschaft",
@@ -24459,6 +24462,12 @@
     "überprüfungsfrist"
   ],
   "fristsetzungen": [
+    "überprüfungsfrist"
+  ],
+  "ereignis": [
+    "überprüfungsfrist"
+  ],
+  "befristung": [
     "überprüfungsfrist"
   ],
   "endgültigen": [
