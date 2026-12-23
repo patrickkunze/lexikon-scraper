@@ -294,7 +294,6 @@
     "ausbildung",
     "ausbildung",
     "ausbildung",
-    "ausbildung",
     "auskunftspflicht",
     "ausschließlichkeitserklärung",
     "beamte-als-betreuer",
@@ -10351,6 +10350,15 @@
     "software",
     "unfallversicherung"
   ],
+  "https": [
+    "ausbildung",
+    "betreuungszahlen",
+    "impressum",
+    "online-lexikon-betreuungsrecht:über-online-lexikon-betreuungsrecht",
+    "persönliches-budget",
+    "software",
+    "spielwiese"
+  ],
   "link": [
     "ausbildung",
     "bezirksrevisor",
@@ -15551,14 +15559,6 @@
   ],
   "statistik": [
     "betreuungszahlen"
-  ],
-  "https": [
-    "betreuungszahlen",
-    "impressum",
-    "online-lexikon-betreuungsrecht:über-online-lexikon-betreuungsrecht",
-    "persönliches-budget",
-    "software",
-    "spielwiese"
   ],
   "vorsorgeregister": [
     "betreuungszahlen",
