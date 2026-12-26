@@ -2653,7 +2653,6 @@
     "berufsbetreuer",
     "besonderer-vertreter-im-verwaltungsverfahren",
     "besonderer-vertreter-im-verwaltungsverfahren",
-    "besonderer-vertreter-im-verwaltungsverfahren",
     "bestattung",
     "bestattung",
     "bestattung",
@@ -5873,6 +5872,7 @@
     "ausbildung",
     "ausländer",
     "ausländer",
+    "besonderer-vertreter-im-verwaltungsverfahren",
     "besonderer-vertreter-im-verwaltungsverfahren",
     "betreuerpflichten",
     "betreuungsverein",
@@ -12518,7 +12518,7 @@
     "besonderer-vertreter-im-verwaltungsverfahren",
     "vertretung-gegenüber-behörden"
   ],
-  "verwaltungsrecht": [
+  "observanz": [
     "besonderer-vertreter-im-verwaltungsverfahren"
   ],
   "rechtsbegriff": [
